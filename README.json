@@ -19,7 +19,7 @@
             "open_issues": 341,
             "owner": "junegunn",
             "repo": "fzf",
-            "stars": 84535,
+            "stars": 84545,
             "topics": [
               "bash",
               "cli",
@@ -51,7 +51,7 @@
             "open_issues": 90,
             "owner": "junegunn",
             "repo": "vim-plug",
-            "stars": 35792,
+            "stars": 35790,
             "topics": [
               "vim"
             ]
@@ -71,10 +71,10 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T23:54:52Z",
-            "open_issues": 379,
+            "open_issues": 381,
             "owner": "swc-project",
             "repo": "swc",
-            "stars": 34223,
+            "stars": 34224,
             "topics": [
               "babel",
               "compiler",
@@ -107,7 +107,7 @@
             "open_issues": 89,
             "owner": "yunjey",
             "repo": "pytorch-tutorial",
-            "stars": 32534,
+            "stars": 32532,
             "topics": [
               "deep-learning",
               "neural-networks",
@@ -139,7 +139,7 @@
             "open_issues": 94,
             "owner": "posquit0",
             "repo": "Awesome-CV",
-            "stars": 29033,
+            "stars": 29036,
             "topics": [
               "awesome",
               "coverletter",
@@ -171,7 +171,7 @@
             "open_issues": 4,
             "owner": "jbee37142",
             "repo": "Interview_Question_for_Beginner",
-            "stars": 21843,
+            "stars": 21842,
             "topics": [
               "awesome",
               "beginner",
@@ -231,7 +231,7 @@
             "open_issues": 238,
             "owner": "davidshimjs",
             "repo": "qrcodejs",
-            "stars": 14317,
+            "stars": 14316,
             "topics": []
           },
           "first_seen": "2026-08-28T21:32:08.990Z"
@@ -252,7 +252,7 @@
             "open_issues": 473,
             "owner": "pinpoint-apm",
             "repo": "pinpoint",
-            "stars": 13873,
+            "stars": 13872,
             "topics": [
               "agent",
               "apm",
@@ -428,7 +428,7 @@
             "open_issues": 4,
             "owner": "kjw0612",
             "repo": "awesome-rnn",
-            "stars": 6207,
+            "stars": 6206,
             "topics": []
           },
           "first_seen": "2026-08-28T21:32:08.990Z"
@@ -449,7 +449,7 @@
             "open_issues": 76,
             "owner": "naver",
             "repo": "billboard.js",
-            "stars": 6027,
+            "stars": 6026,
             "topics": [
               "canvas",
               "charting-library",
@@ -477,7 +477,7 @@
             "open_issues": 207,
             "owner": "black7375",
             "repo": "Firefox-UI-Fix",
-            "stars": 5926,
+            "stars": 5925,
             "topics": [
               "firefox",
               "firefox-css",
@@ -512,7 +512,7 @@
             "open_issues": 24,
             "owner": "nhn",
             "repo": "tui.chart",
-            "stars": 5391,
+            "stars": 5390,
             "topics": [
               "canvas",
               "chart",
@@ -577,7 +577,7 @@
             "open_issues": 0,
             "owner": "naver",
             "repo": "fe-news",
-            "stars": 6292,
+            "stars": 6291,
             "topics": [
               "angular",
               "css",
@@ -852,7 +852,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-24T16:17:20Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "JiHong88",
             "repo": "suneditor",
             "stars": 2044,
@@ -1716,7 +1716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T20:20:29.472Z",
+    "last_updated": "2026-11-28T19:09:12.762Z",
     "original_repository_info": {
       "archived": false,
       "description": "🇰🇷 Curating the best projects that were made and mainly contributed by Korean developers",
