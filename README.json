@@ -15,11 +15,11 @@
             "id": 13807606,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-24T12:49:22Z",
-            "open_issues": 341,
+            "last_commit": "2026-11-30T13:42:32Z",
+            "open_issues": 343,
             "owner": "junegunn",
             "repo": "fzf",
-            "stars": 84646,
+            "stars": 84683,
             "topics": [
               "bash",
               "cli",
@@ -51,7 +51,7 @@
             "open_issues": 90,
             "owner": "junegunn",
             "repo": "vim-plug",
-            "stars": 35793,
+            "stars": 35792,
             "topics": [
               "vim"
             ]
@@ -70,11 +70,11 @@
             "id": 115110181,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T19:04:56Z",
-            "open_issues": 382,
+            "last_commit": "2026-11-30T04:11:18Z",
+            "open_issues": 381,
             "owner": "swc-project",
             "repo": "swc",
-            "stars": 34223,
+            "stars": 34222,
             "topics": [
               "babel",
               "compiler",
@@ -139,7 +139,7 @@
             "open_issues": 94,
             "owner": "posquit0",
             "repo": "Awesome-CV",
-            "stars": 29047,
+            "stars": 29053,
             "topics": [
               "awesome",
               "coverletter",
@@ -171,7 +171,7 @@
             "open_issues": 4,
             "owner": "jbee37142",
             "repo": "Interview_Question_for_Beginner",
-            "stars": 21849,
+            "stars": 21850,
             "topics": [
               "awesome",
               "beginner",
@@ -248,11 +248,11 @@
             "id": 25459400,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T07:28:19Z",
-            "open_issues": 473,
+            "last_commit": "2026-11-30T08:56:24Z",
+            "open_issues": 472,
             "owner": "pinpoint-apm",
             "repo": "pinpoint",
-            "stars": 13873,
+            "stars": 13875,
             "topics": [
               "agent",
               "apm",
@@ -280,7 +280,7 @@
             "open_issues": 129,
             "owner": "summernote",
             "repo": "summernote",
-            "stars": 11841,
+            "stars": 11839,
             "topics": [
               "javascript",
               "summernote",
@@ -312,7 +312,7 @@
             "open_issues": 22,
             "owner": "gyoogle",
             "repo": "tech-interview-for-developer",
-            "stars": 17710,
+            "stars": 17712,
             "topics": [
               "algorithm",
               "computer-science",
@@ -349,7 +349,7 @@
             "open_issues": 208,
             "owner": "nhn",
             "repo": "tui.calendar",
-            "stars": 12677,
+            "stars": 12674,
             "topics": [
               "calendar",
               "daily",
@@ -381,7 +381,7 @@
             "open_issues": 47,
             "owner": "kjw0612",
             "repo": "awesome-deep-vision",
-            "stars": 11196,
+            "stars": 11198,
             "topics": []
           },
           "first_seen": "2026-08-28T21:32:08.990Z"
@@ -445,8 +445,8 @@
             "id": 93701214,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T00:46:32Z",
-            "open_issues": 76,
+            "last_commit": "2026-11-30T19:25:33Z",
+            "open_issues": 81,
             "owner": "naver",
             "repo": "billboard.js",
             "stars": 6027,
@@ -477,7 +477,7 @@
             "open_issues": 207,
             "owner": "black7375",
             "repo": "Firefox-UI-Fix",
-            "stars": 5926,
+            "stars": 5927,
             "topics": [
               "firefox",
               "firefox-css",
@@ -547,7 +547,7 @@
             "open_issues": 289,
             "owner": "nhn",
             "repo": "tui.image-editor",
-            "stars": 7663,
+            "stars": 7664,
             "topics": [
               "canvas",
               "drawing",
@@ -613,7 +613,7 @@
             "open_issues": 25,
             "owner": "yeun",
             "repo": "open-color",
-            "stars": 5585,
+            "stars": 5584,
             "topics": [
               "adobe-library",
               "color",
@@ -641,7 +641,7 @@
             "open_issues": 5,
             "owner": "hyochan",
             "repo": "react-native-iap",
-            "stars": 3221,
+            "stars": 3220,
             "topics": [
               "amazon",
               "android",
@@ -674,7 +674,7 @@
             "open_issues": 8,
             "owner": "naver",
             "repo": "egjs-flicking",
-            "stars": 2920,
+            "stars": 2921,
             "topics": [
               "angular",
               "carousel",
@@ -794,7 +794,7 @@
             "id": 159097215,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-23T05:04:40Z",
+            "last_commit": "2026-11-30T05:04:43Z",
             "open_issues": 269,
             "owner": "javascript-tutorial",
             "repo": "ko.javascript.info",
@@ -855,7 +855,7 @@
             "open_issues": 5,
             "owner": "JiHong88",
             "repo": "suneditor",
-            "stars": 2045,
+            "stars": 2046,
             "topics": [
               "cms",
               "contenteditable",
@@ -933,7 +933,7 @@
             "open_issues": 53,
             "owner": "salgum1114",
             "repo": "react-design-editor",
-            "stars": 1709,
+            "stars": 1710,
             "topics": [
               "animejs",
               "ant-design",
@@ -1215,11 +1215,11 @@
             "id": 85386965,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-23T10:15:16Z",
+            "last_commit": "2026-11-30T11:00:16Z",
             "open_issues": 14,
             "owner": "acekyd",
             "repo": "made-in-nigeria",
-            "stars": 1161,
+            "stars": 1162,
             "topics": [
               "africa",
               "made-in-naija",
@@ -1242,7 +1242,7 @@
             "language": "TypeScript",
             "license": null,
             "last_commit": "2024-03-21T19:51:29Z",
-            "open_issues": 80,
+            "open_issues": 77,
             "owner": "mohebifar",
             "repo": "made-in-iran",
             "stars": 973,
@@ -1716,7 +1716,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T19:34:25.353Z",
+    "last_updated": "2026-12-01T00:24:20.918Z",
     "original_repository_info": {
       "archived": false,
       "description": "🇰🇷 Curating the best projects that were made and mainly contributed by Korean developers",
